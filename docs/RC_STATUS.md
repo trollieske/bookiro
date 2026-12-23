@@ -1,5 +1,8 @@
 # Bookiro Android — Release Candidate status (handoff)
 
+> **Historisk dokument (rc6, 2026-10-08).** Gjeldende status og handover for
+> rc7–rc9 finnes i [`docs/HANDOVER_2026-12-23.md`](HANDOVER_2026-12-23.md).
+
 Branch: `release/bookiro-android-rc`
 Base: `d6bf7da` (`overnight-review` tip) — a strict descendant of `bookiro/main`
 and `feat/home-onboarding`.
